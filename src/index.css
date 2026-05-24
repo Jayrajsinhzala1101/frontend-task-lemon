@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  margin:0;
+  padding:0;
+  overflow-x:hidden;
+  background:#071207;
+  color:white;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+#root{
+  background:#0B1D0B;
+  min-height:100vh;
+}
+
+img {
+  user-select: none;
+  pointer-events: none;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .35);
+}
